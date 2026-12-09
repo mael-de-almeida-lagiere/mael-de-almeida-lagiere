@@ -1,4 +1,4 @@
-# Maël DE ALMEIDA-LAGIERE · BUT Informatique 🎓
+# Mael DE ALMEIDA-LAGIERE · BUT Informatique 🎓
 
 Étudiant en **2ᵉ année de BUT Informatique** (parcours *Réalisation d'applications*) à l'**IUT de Bayonne et du Pays Basque**, Université de Pau et des Pays de l'Adour.
 Ce compte rassemble mon parcours universitaire : projet en cours, SAÉ et compétences du BUT.
