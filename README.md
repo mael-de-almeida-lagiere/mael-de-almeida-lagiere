@@ -104,5 +104,5 @@ Les SAÉ (*Situations d'Apprentissage et d'Évaluation*) sont les projets du BUT
 
 ## 📫 Me contacter
 
-- 💼 LinkedIn : [Maël De Almeida](https://www.linkedin.com/in/mael-de-almeida-lagiere/)
+- 💼 LinkedIn : [Mael De Almeida-Lagière](https://www.linkedin.com/in/mael-de-almeida-lagiere/)
 - ✉️ E-mail : mdalagiere@iutbayonne.univ-pau.fr
